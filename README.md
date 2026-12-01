@@ -1,10 +1,15 @@
-# XPlatform Solutions — Frontend Website
+<!-- # XPlatform Solutions — Frontend Website
 
+<<<<<<< HEAD
 A responsive React 18 + Vite frontend for XPlatform Solutions.
+=======
+A responsive React + Vite frontend for XPlatform Solutions. No backend is included.
+>>>>>>> 836ccae6a0e4614a4f9e4daccc49642eda978574
 
 ## Run locally
 1. Install Node.js 18+.
 2. Extract the project.
+<<<<<<< HEAD
 3. Run `npm install`.
 4. Run `npm run dev`.
 5. Open the local URL printed by Vite.
@@ -35,3 +40,23 @@ GSAP + ScrollTrigger power entrance/reveal and ambient animations. Swiper powers
 
 ## SEO deployment note
 Deploy the complete `dist/` folder. Configure the web server to serve nested `index.html` files, redirect `www` to the selected canonical host, enforce HTTPS and return `404.html` with HTTP status 404 for missing paths. Submit `https://xplatformsolution.com/sitemap.xml` to Google Search Console only after confirming that the canonical domain is correct and deployed.
+=======
+3. Run `npm install`
+4. Run `npm run dev`
+5. Open the local URL printed by Vite.
+
+## Production build
+Run `npm run build`. The deployable static site is generated in `dist/`.
+
+## Customisation
+- Replace concept project cards in `src/main.jsx` with approved project details and screenshots.
+- Update the contact email in the `Contact` component.
+- Update services, FAQs and company copy in `src/main.jsx`.
+- Brand logo is stored at `public/logo.png`.
+
+## Frontend-only contact form
+The contact form opens the visitor's configured email application using a `mailto:` link. It does not submit to a server or store personal data. Replace the email address with the company's verified contact address before publishing.
+
+## Animation
+GSAP + ScrollTrigger power entrance/reveal and ambient animations. Swiper powers the project carousel. Reduced-motion preferences and touch-device cursor fallback are included.
+>>>>>>> 836ccae6a0e4614a4f9e4daccc49642eda978574 -->
