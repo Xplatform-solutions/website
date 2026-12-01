@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xplatformsolution.com/sitemap.xml

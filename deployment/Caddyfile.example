@@ -1,0 +1,30 @@
+# Example for an AWS EC2 server using Caddy.
+# Update the root path to the directory where the built dist/ files are deployed.
+
+www.xplatformsolution.com {
+    redir https://xplatformsolution.com{uri} 301
+}
+
+xplatformsolution.com {
+    root * /var/www/xplatform-solutions/dist
+
+    encode zstd gzip
+
+    header {
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "strict-origin-when-cross-origin"
+    }
+
+    @hashedAssets path /assets/*
+    header @hashedAssets Cache-Control "public, max-age=31536000, immutable"
+
+    @webpImages path *.webp
+    header @webpImages Cache-Control "public, max-age=2592000"
+
+    file_server
+
+    handle_errors {
+        rewrite * /404.html
+        file_server
+    }
+}
