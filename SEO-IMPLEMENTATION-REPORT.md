@@ -2,7 +2,7 @@
 
 ## Scope and limitations
 
-This is a source-code audit and implementation against the supplied React + Vite frontend archive. The production host, DNS, TLS certificate, server response headers, Google Search Console, GA4, GTM, Google Business Profile and live Core Web Vitals could not be independently verified from this source archive. The domain `https://xplatformsolution.com` and contact email `hello@xplatformsolution.com` are used as the canonical identity based on the supplied project context; confirm that this is the exact production domain before deployment.
+This is a source-code audit and implementation against the supplied React + Vite frontend archive. The production host, DNS, TLS certificate, server response headers, Google Search Console, GA4, GTM, Google Business Profile and live Core Web Vitals could not be independently verified from this source archive. The domain `https://xplatformsolutions.com` and contact email `hello@xplatformsolutions.com` are used as the canonical identity based on the supplied project context; confirm that this is the exact production domain before deployment.
 
 ## Framework and architecture found
 
@@ -22,7 +22,7 @@ This is a source-code audit and implementation against the supplied React + Vite
 - A `Caddyfile.example` showing HTTPS/canonical-host redirect, compression, static caching and custom 404 handling. This is an example only and must be installed and adapted on the actual server.
 - WebP versions of all 27 PNG assets, with descriptive filenames. Aggregate source image size reduced from about 22.90 MiB to 1.31 MiB (about 94.3%).
 - Removed a duplicate Google Fonts CSS import; the document head now preconnects to Google Fonts and loads the font stylesheet with `display=swap`.
-- Corrected the inconsistent contact email to `hello@xplatformsolution.com`.
+- Corrected the inconsistent contact email to `hello@xplatformsolutions.com`.
 - Removed placeholder social links rather than inventing profile URLs.
 - Fixed nested anchor markup in the footer and corrected the footer FAQ anchor.
 - Added crawlable footer links to the six service URLs.
@@ -102,7 +102,7 @@ Each article should include first-hand examples, clear author/editor information
 ### Google Search Console
 1. Verify the exact production domain with a Domain property using the DNS TXT record from Google.
 2. Confirm the canonical host and HTTPS version are the same as this implementation.
-3. Submit `https://xplatformsolution.com/sitemap.xml`.
+3. Submit `https://xplatformsolutions.com/sitemap.xml`.
 4. Inspect the homepage and all six service URLs; run URL Inspection and Test Live URL.
 5. Review Page Indexing, Sitemaps, HTTPS and Core Web Vitals reports after Google has collected enough data.
 

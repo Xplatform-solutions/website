@@ -80,8 +80,8 @@ export function Footer() {
           </p>
 
 
-          <a className="footer-email" href="mailto:hello@xplatformsolution.com">
-            Contact us: hello@xplatformsolution.com
+          <a className="footer-email" href="mailto:hello@xplatformsolutions.com">
+            Contact us: hello@xplatformsolutions.com
           </a>
         </div>
 

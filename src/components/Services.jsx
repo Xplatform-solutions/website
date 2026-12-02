@@ -1,176 +1,225 @@
 import { Reveal } from "./Header.jsx";
-import React, { useEffect, useRef, useState } from "react";
-import { createRoot } from "react-dom/client";
+import  { useEffect, useRef } from "react";
+
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, EffectCreative } from "swiper/modules";
-import { createPortal } from "react-dom";
 import {
-  Lightbulb,
-  Rocket,
-  BadgeIndianRupee,
-  Users,
-  Handshake,
-  Target,
   ArrowUpRight,
   ArrowRight,
-  Menu,
-  X,
   Sparkles,
   Code2,
   Smartphone,
   BrainCircuit,
-  Database,
   Cloud,
   Palette,
-  ShieldCheck,
   Zap,
-  Check,
-  Plus,
-  Minus,
-  MoveUpRight,
-  Globe2,
   Layers3,
-  ChevronDown,
-  ChevronLeft,
-  ChevronRight,
+
 } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const services = [
+export const services = [
   {
     icon: Code2,
     title: "Web Development",
-    desc: "Fast, accessible and scalable websites and web applications built around your business goals.",
+    slug: "web-development",
+    desc: "Modern, responsive and high-performance websites and web applications.",
     tags: ["React", "Next.js", "Node.js"],
+    details:
+      "We build fast, secure and scalable websites tailored to your business goals. From corporate websites to complex web applications, we create digital experiences that help businesses grow.",
+    features: [
+      "Business & Corporate Websites",
+      "Custom Web Applications",
+      "E-commerce Development",
+      "Frontend & Backend Development",
+      "Website Maintenance & Optimization",
+    ],
   },
   {
     icon: Smartphone,
-    title: "App Development",
-    desc: "Intuitive mobile experiences that connect your customers to the services they need.",
+    title: "Mobile App Development",
+    slug: "mobile-app-development",
+    desc: "Powerful mobile applications for Android and iOS platforms.",
     tags: ["Flutter", "React Native", "iOS & Android"],
-  },
-  {
-    icon: BrainCircuit,
-    title: "AI & Automation",
-    desc: "Practical AI, intelligent workflows and automation that help teams do more with less.",
-    tags: ["GenAI", "Machine Learning", "Automation"],
-  },
-  {
-    icon: Database,
-    title: "Data-Driven Products",
-    desc: "Turn disconnected information into clear insights, useful dashboards and smarter decisions.",
-    tags: ["Analytics", "BI", "Data Engineering"],
+    details:
+      "We develop intuitive and feature-rich mobile applications that deliver seamless experiences across Android and iOS devices.",
+    features: [
+      "Android App Development",
+      "iOS App Development",
+      "Cross-platform Applications",
+      "API & Backend Integration",
+      "App Maintenance & Support",
+    ],
   },
   {
     icon: Palette,
     title: "UI/UX Design",
-    desc: "Thoughtful product design that makes complex experiences feel simple and natural.",
-    tags: ["Research", "Prototyping", "Design Systems"],
+    slug: "ui-ux-design",
+    desc: "Beautiful, intuitive and user-focused digital product experiences.",
+    tags: ["Research", "Figma", "Prototyping"],
+    details:
+      "We design meaningful digital experiences through research, creative thinking and user-centered design principles.",
+    features: [
+      "Website UI/UX Design",
+      "Mobile App Design",
+      "Wireframing & Prototyping",
+      "Design Systems",
+      "User Experience Research",
+    ],
+  },
+  {
+    icon: Zap,
+    title: "AI Automation",
+    slug: "ai-automation",
+    desc: "Automate repetitive workflows and improve business productivity.",
+    tags: ["n8n", "Python", "Workflows"],
+    details:
+      "We implement intelligent automation solutions that reduce manual work, connect business systems and improve operational efficiency.",
+    features: [
+      "Business Process Automation",
+      "Workflow Automation",
+      "CRM & API Automation",
+      "Document Processing",
+      "AI-powered Workflows",
+    ],
+  },
+  {
+    icon: BrainCircuit,
+    title: "AI & Machine Learning",
+    slug: "ai-machine-learning",
+    desc: "Transform business data into intelligent and predictive solutions.",
+    tags: ["Python", "ML", "Deep Learning"],
+    details:
+      "We develop intelligent systems using machine learning and AI to help businesses analyze information, automate decisions and solve complex problems.",
+    features: [
+      "Predictive Analytics",
+      "Machine Learning Models",
+      "Computer Vision",
+      "Natural Language Processing",
+      "Data Science Solutions",
+    ],
+  },
+  {
+    icon: Sparkles,
+    title: "AI Agents & Chatbots",
+    slug: "ai-agents-chatbots",
+    desc: "Build intelligent conversational assistants for your business.",
+    tags: ["LLMs", "RAG", "LangChain"],
+    details:
+      "We create AI-powered assistants that understand business information, answer questions and help automate customer and internal operations.",
+    features: [
+      "AI Customer Support Chatbots",
+      "Custom AI Agents",
+      "RAG Knowledge Assistants",
+      "WhatsApp Chatbots",
+      "LLM Integration",
+    ],
+  },
+  {
+    icon: Layers3,
+    title: "Enterprise Software",
+    slug: "enterprise-software",
+    desc: "Custom software solutions designed around your business operations.",
+    tags: ["ERP", "CRM", "Custom Software"],
+    details:
+      "We develop scalable business software that simplifies operations, centralizes information and improves team productivity.",
+    features: [
+      "Custom Business Software",
+      "ERP & CRM Development",
+      "Management Portals",
+      "Business Process Systems",
+      "Third-party Integrations",
+    ],
   },
   {
     icon: Cloud,
-    title: "Cloud & Integrations",
-    desc: "Reliable infrastructure and connected systems designed to grow with your operations.",
-    tags: ["AWS", "APIs", "DevOps"],
+    title: "Cloud & API Integration",
+    slug: "cloud-api-integration",
+    desc: "Connect systems and deploy reliable, scalable cloud infrastructure.",
+    tags: ["AWS", "REST APIs", "DevOps"],
+    details:
+      "We help businesses build connected digital ecosystems through cloud infrastructure, API integrations and reliable deployment solutions.",
+    features: [
+      "AWS Cloud Deployment",
+      "REST API Development",
+      "Third-party API Integration",
+      "Cloud Migration",
+      "DevOps & Infrastructure",
+    ],
   },
 ];
 
-// const projects = [
-//   {
-//     category: "DIGITAL PRODUCT",
-//     title: "A better way to manage work",
-//     desc: "A streamlined digital workspace concept bringing teams, tasks and information together.",
-//     tone: "blue",
-//     url: "Product platform",
-//   },
-//   {
-//     category: "AI & AUTOMATION",
-//     title: "Intelligence into action",
-//     desc: "An AI-powered experience designed to turn everyday data into practical next steps.",
-//     tone: "violet",
-//     url: "AI experience",
-//   },
-//   {
-//     category: "WEB EXPERIENCE",
-//     title: "A storefront built to convert",
-//     desc: "A clean commerce experience with a strong visual system and a frictionless journey.",
-//     tone: "peach",
-//     url: "Commerce website",
-//   },
-// ];
 
 export function Services() {
   const projectTrackRef = useRef(null);
 
   useEffect(() => {
-  const track = projectTrackRef.current;
-  const container = track?.parentElement;
+    const track = projectTrackRef.current;
+    const container = track?.parentElement;
 
-  if (!track || !container) return;
+    if (!track || !container) return;
 
-  let isDragging = false;
-  let startX = 0;
-  let startTranslate = 0;
-  let currentTranslate = 0;
+    let isDragging = false;
+    let startX = 0;
+    let startTranslate = 0;
+    let currentTranslate = 0;
 
-  const getPosition = () => {
-    const transform = getComputedStyle(track).transform;
+    const getPosition = () => {
+      const transform = getComputedStyle(track).transform;
 
-    if (transform === "none") return 0;
+      if (transform === "none") return 0;
 
-    return new DOMMatrixReadOnly(transform).m41;
-  };
+      return new DOMMatrixReadOnly(transform).m41;
+    };
 
-  const startDrag = (e) => {
-    if (e.pointerType === "mouse" && e.button !== 0) return;
+    const startDrag = (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
 
-    isDragging = true;
-    startX = e.clientX;
-    currentTranslate = getPosition();
-    startTranslate = currentTranslate;
+      isDragging = true;
+      startX = e.clientX;
+      currentTranslate = getPosition();
+      startTranslate = currentTranslate;
 
-    track.style.animationPlayState = "paused";
-    track.style.transform = `translate3d(${currentTranslate}px, 0, 0)`;
+      track.style.animationPlayState = "paused";
+      track.style.transform = `translate3d(${currentTranslate}px, 0, 0)`;
 
-    container.classList.add("is-dragging");
-    container.setPointerCapture(e.pointerId);
-  };
+      container.classList.add("is-dragging");
+      container.setPointerCapture(e.pointerId);
+    };
 
-  const drag = (e) => {
-    if (!isDragging) return;
+    const drag = (e) => {
+      if (!isDragging) return;
 
-    const delta = e.clientX - startX;
-    currentTranslate = startTranslate + delta;
+      const delta = e.clientX - startX;
+      currentTranslate = startTranslate + delta;
 
-    track.style.transform = `translate3d(${currentTranslate}px, 0, 0)`;
-  };
+      track.style.transform = `translate3d(${currentTranslate}px, 0, 0)`;
+    };
 
-  const stopDrag = () => {
-    if (!isDragging) return;
+    const stopDrag = () => {
+      if (!isDragging) return;
 
-    isDragging = false;
-    container.classList.remove("is-dragging");
+      isDragging = false;
+      container.classList.remove("is-dragging");
 
-    // Resume autoplay from the animation's normal position
-    track.style.transform = "";
-    track.style.animationPlayState = "";
-  };
+      // Resume autoplay from the animation's normal position
+      track.style.transform = "";
+      track.style.animationPlayState = "";
+    };
 
-  container.addEventListener("pointerdown", startDrag);
-  container.addEventListener("pointermove", drag);
-  container.addEventListener("pointerup", stopDrag);
-  container.addEventListener("pointercancel", stopDrag);
+    container.addEventListener("pointerdown", startDrag);
+    container.addEventListener("pointermove", drag);
+    container.addEventListener("pointerup", stopDrag);
+    container.addEventListener("pointercancel", stopDrag);
 
-  return () => {
-    container.removeEventListener("pointerdown", startDrag);
-    container.removeEventListener("pointermove", drag);
-    container.removeEventListener("pointerup", stopDrag);
-    container.removeEventListener("pointercancel", stopDrag);
-  };
-}, []);
+    return () => {
+      container.removeEventListener("pointerdown", startDrag);
+      container.removeEventListener("pointermove", drag);
+      container.removeEventListener("pointerup", stopDrag);
+      container.removeEventListener("pointercancel", stopDrag);
+    };
+  }, []);
   return (
     <section className="services section-pad" id="services">
       <div className="services-container">
@@ -192,77 +241,43 @@ export function Services() {
           </div>
         </Reveal>
 
-        {/* <div className="service-grid">
+        <div className="service-grid">
           {services.map((s, i) => {
             const Icon = s.icon;
+
             return (
-              <Reveal key={s.title} className="service-cell">
-                <div className="service-number">0{i + 1}</div>
-                <div className="service-icon">
-                  <Icon size={23} />
-                </div>
-                <h3>{s.title}</h3>
-                <p>{s.desc}</p>
-                <div className="tag-row">
-                  {s.tags.map((t) => (
-                    <span key={t}>{t}</span>
-                  ))}
-                </div>
-                <a
-                  href="#contact"
-                  className="circle-arrow"
-                  aria-label={`Discuss ${s.title}`}
-                >
-                  <ArrowUpRight size={18} />
+              <Reveal key={s.slug} className="service-cell">
+                <a href={`/services/${s.slug}`} className="service-card">
+                  <div className="service-card-top">
+                    <span className="service-number">0{i + 1}</span>
+
+                    <div className="service-icon">
+                      <Icon size={25} strokeWidth={1.7} />
+                    </div>
+
+                    <ArrowUpRight className="service-arrow" size={22} />
+                  </div>
+
+                  <h3>{s.title}</h3>
+
+                  <p>{s.desc}</p>
+
+                  <div className="tag-row">
+                    {s.tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
+                  </div>
+
+                  <div className="service-card-bottom">
+                    <span>Explore Service</span>
+                    <ArrowRight size={16} />
+                  </div>
                 </a>
               </Reveal>
             );
           })}
-        </div> */}
-      </div>
-      
-{/* Bottom project preview */}
-<div className="hero-projects">
-  <div
-    className="hero-project-track"
-    ref={projectTrackRef}
-    onMouseEnter={() => {
-      projectTrackRef.current?.classList.add("paused");
-    }}
-    onMouseLeave={() => {
-      projectTrackRef.current?.classList.remove("paused");
-    }}
-  >
-    {[
-      ["01 / WEB DEVELOPMENT", "/web-development.webp", "Web Development", "project-one"],
-      ["02 / MOBILE APP DEVELOPMENT", "/mobile-app-development.webp", "Mobile App Development", "project-two"],
-      ["03 / UI/UX DESIGN", "/ui-ux-design.webp", "UI/UX Design", "project-three"],
-      ["04 / AI AUTOMATION", "/ai-automation.webp", "AI Automation", "project-four"],
-      ["05 / AI & MACHINE LEARNING", "/ai-machine-learning.webp", "AI and Machine Learning", "project-five"],
-      ["06 / AI AGENTS & CHATBOTS", "/ai-agents-chatbots.webp", "AI Agents and Chatbots", "project-six"],
-      ["07 / ENTERPRISE SOFTWARE", "/enterprise-software.webp", "Enterprise Software", "project-seven"],
-      ["08 / CLOUD & API INTEGRATION", "/cloud-api-integration.webp", "Cloud and API Integration", "project-eight"],
-    ].concat([
-      ["01 / WEB DEVELOPMENT", "/web-development.webp", "Web Development", "project-one"],
-      ["02 / MOBILE APP DEVELOPMENT", "/mobile-app-development.webp", "Mobile App Development", "project-two"],
-      ["03 / UI/UX DESIGN", "/ui-ux-design.webp", "UI/UX Design", "project-three"],
-      ["04 / AI AUTOMATION", "/ai-automation.webp", "AI Automation", "project-four"],
-      ["05 / AI & MACHINE LEARNING", "/ai-machine-learning.webp", "AI and Machine Learning", "project-five"],
-      ["06 / AI AGENTS & CHATBOTS", "/ai-agents-chatbots.webp", "AI Agents and Chatbots", "project-six"],
-      ["07 / ENTERPRISE SOFTWARE", "/enterprise-software.webp", "Enterprise Software", "project-seven"],
-      ["08 / CLOUD & API INTEGRATION", "/cloud-api-integration.webp", "Cloud and API Integration", "project-eight"],
-    ]).map(([label, src, alt, className], index) => (
-      <div className={`hero-project ${className}`} key={`${className}-${index}`}>
-        <span>{label}</span>
-        <div className="project-artwork">
-          <img src={src} alt={alt} loading="lazy" decoding="async" draggable="false" />
         </div>
       </div>
-    ))}
-  </div>
-</div>
-
     </section>
   );
 }
-

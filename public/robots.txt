@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xplatformsolution.com/sitemap.xml
+Sitemap: https://xplatformsolutions.com/sitemap.xml

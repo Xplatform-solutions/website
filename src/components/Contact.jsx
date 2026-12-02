@@ -122,8 +122,8 @@ export function Contact() {
 
             <div className="contact-simple-email">
               <span>EMAIL US DIRECTLY</span>
-              <a href="mailto:hello@xplatformsolution.com">
-                hello@xplatformsolution.com <ArrowUpRight size={16} />
+              <a href="mailto:hello@xplatformsolutions.com">
+                hello@xplatformsolutions.com <ArrowUpRight size={16} />
               </a>
             </div>
           </div>

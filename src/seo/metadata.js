@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const SITE_URL = "https://xplatformsolution.com";
+const SITE_URL = "https://xplatformsolutions.com";
 const SITE_NAME = "XPlatform Solutions";
 const DEFAULT_IMAGE = `${SITE_URL}/logo.webp`;
 

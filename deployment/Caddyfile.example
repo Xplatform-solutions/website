@@ -1,11 +1,11 @@
 # Example for an AWS EC2 server using Caddy.
 # Update the root path to the directory where the built dist/ files are deployed.
 
-www.xplatformsolution.com {
-    redir https://xplatformsolution.com{uri} 301
+www.xplatformsolutions.com {
+    redir https://xplatformsolutions.com{uri} 301
 }
 
-xplatformsolution.com {
+xplatformsolutions.com {
     root * /var/www/xplatform-solutions/dist
 
     encode zstd gzip

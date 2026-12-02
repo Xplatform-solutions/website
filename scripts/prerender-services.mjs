@@ -5,14 +5,14 @@ import { servicePages } from "../src/seo/serviceContent.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
-const siteUrl = "https://xplatformsolution.com";
+const siteUrl = "https://xplatformsolutions.com";
 const organization = {
   "@type": "Organization",
   "@id": `${siteUrl}/#organization`,
   name: "XPlatform Solutions",
   url: `${siteUrl}/`,
   logo: `${siteUrl}/logo.webp`,
-  email: "hello@xplatformsolution.com",
+  email: "hello@xplatformsolutions.com",
 };
 const assetFiles = await readdir(path.join(dist, "assets"));
 const stylesheet = assetFiles.find((file) => file.endsWith(".css"));
@@ -88,7 +88,7 @@ for (const [slug, service] of Object.entries(servicePages)) {
 <section class="seo-service-section"><p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p><h2>Questions about ${esc(service.name.toLowerCase())}</h2><div class="seo-faqs">${faqs}</div></section>
 <section class="seo-service-cta"><h2>Have a project in mind?</h2><p>Tell us what you are trying to achieve. We can help define a practical next step.</p><a class="button button-dark" href="/#contact">Start a conversation ↗</a></section>
 <section class="seo-related"><h2>Explore related services</h2><div>${related}</div></section></main>
-<footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/"><img src="/logo.webp" alt="XPlatform Solutions"><span>XPlatform <b>Solutions</b></span></a><p>Building digital solutions.<br>Empowering businesses.</p><a class="footer-email" href="mailto:hello@xplatformsolution.com">hello@xplatformsolution.com</a></div><div class="footer-links"><a href="/#services">All services</a><a href="/#work">Our work</a><a href="/#contact">Contact</a></div></div></footer>
+<footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/"><img src="/logo.webp" alt="XPlatform Solutions"><span>XPlatform <b>Solutions</b></span></a><p>Building digital solutions.<br>Empowering businesses.</p><a class="footer-email" href="mailto:hello@xplatformsolutions.com">hello@xplatformsolutions.com</a></div><div class="footer-links"><a href="/#services">All services</a><a href="/#work">Our work</a><a href="/#contact">Contact</a></div></div></footer>
 </body></html>`;
   const outputDir = path.join(dist, "services", slug);
   await mkdir(outputDir, { recursive: true });

@@ -7,7 +7,7 @@ const organization = {
   name: SITE_NAME,
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logo.webp`,
-  email: "hello@xplatformsolution.com",
+  email: "hello@xplatformsolutions.com",
 };
 
 const website = {

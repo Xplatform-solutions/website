@@ -3,39 +3,6 @@ import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, EffectCreative } from "swiper/modules";
-import { createPortal } from "react-dom";
-import {
-  Lightbulb,
-  Rocket,
-  BadgeIndianRupee,
-  Users,
-  Handshake,
-  Target,
-  ArrowUpRight,
-  ArrowRight,
-  Menu,
-  X,
-  Sparkles,
-  Code2,
-  Smartphone,
-  BrainCircuit,
-  Database,
-  Cloud,
-  Palette,
-  ShieldCheck,
-  Zap,
-  Check,
-  Plus,
-  Minus,
-  MoveUpRight,
-  Globe2,
-  Layers3,
-  ChevronDown,
-  ChevronLeft,
-  ChevronRight,
-} from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -43,24 +10,24 @@ export function Achievements() {
   const achievements = [
     {
       id: 1,
-      title: "30+ Clients Served",
+      title: "Driving Business Growth",
       description:
-        "Helping businesses across various industries achieve their goals.",
+        "Helping businesses improve efficiency and unlock new growth opportunities.",
       type: "brands",
-      image: "/clients-served.webp",
+      image: "/growth.webp",
     },
     {
       id: 2,
-      title: "3 Years of Experience",
-      description: "Bringing seasoned expertise to every project.",
+      title: "Delivering Digital Innovation",
+      description: "Building modern technology solutions that solve real-world challenges.",
       type: "experience",
       image: "/experience.webp",
     },
     {
       id: 3,
-      title: "Empowering Brands to Scale",
+      title: "Creating Meaningful Impact",
       description:
-        "We help brands redirect resources to fuel innovation and expansion.",
+        "Empowering brands through technology, automation, and digital transformation.",
       type: "growth",
       image: "/business-growth.webp",
     },
