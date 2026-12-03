@@ -152,8 +152,8 @@ const projects = [
     "Responsive mobile-first interface"
   ],
   screenshots: [
-    "/projects/project3/Cover.png",
-    "/projects/project3/1.png",
+    "/projects/project3/Cover.webp",
+    "/projects/project3/1.webp",
   ],
 },
 
@@ -201,12 +201,12 @@ const projects = [
     "Responsive User Interface"
   ],
   screenshots: [
-    "/projects/project4/cover.png",
-    "/projects/project4/1.png",
-    "/projects/project4/2.png",
-    "/projects/project4/3.png",
-    "/projects/project4/4.png",
-    "/projects/project4/5.png",
+    "/projects/project4/cover.webp",
+    "/projects/project4/1.webp",
+    "/projects/project4/2.webp",
+    "/projects/project4/3.webp",
+    "/projects/project4/4.webp",
+    "/projects/project4/5.webp",
   ],
 },
 
@@ -256,13 +256,13 @@ const projects = [
     "Mobile-Friendly Interface"
   ],
   screenshots: [
-    "/projects/project5/cover.png",
-    "/projects/project5/1.png",
-    "/projects/project5/2.png",
-    "/projects/project5/3.png",
-    "/projects/project5/4.png",
-    "/projects/project5/5.png",
-    "/projects/project5/6.png",
+    "/projects/project5/cover.webp",
+    "/projects/project5/1.webp",
+    "/projects/project5/2.webp",
+    "/projects/project5/3.webp",
+    "/projects/project5/4.webp",
+    "/projects/project5/5.webp",
+    "/projects/project5/6.webp",
   ],
 },
 ];
