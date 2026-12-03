@@ -1,0 +1,26 @@
+# Xplatform Solutions
+
+> XPlatform Solutions is a cross-platform software engineering company building web applications, mobile apps, backend systems, and AI-powered solutions for startups, small businesses, and product leaders. We focus on scalable architecture, AWS cloud infrastructure, and production-ready digital products.
+
+## Services
+- [Custom Software Development](https://xplatformsolutions.com/): Full-stack web, mobile (iOS/Android), and backend systems
+- [AWS Cloud Infrastructure](https://xplatformsolutions.com/): Architecture, IaC with Terraform, scaling, cost optimization
+- [Systems Architecture](https://xplatformsolutions.com/): Scalable system design and technical strategy
+- [Product Management](https://xplatformsolutions.com/): Discovery, roadmaps, and delivery planning
+
+## Technology Stack
+- [Languages](https://xplatformsolutions.com/): TypeScript, JavaScript, Python, Swift, Kotlin, Go
+- [Frontend](https://xplatformsolutions.com/): React, Next.js, React Native, Flutter
+- [Backend](https://xplatformsolutions.com/): Node.js, ASP.NET, FastAPI, GraphQL, REST
+- [Cloud & Infra](https://xplatformsolutions.com/): AWS, Terraform, Docker, Kubernetes, CI/CD
+- [Data](https://xplatformsolutions.com/): PostgreSQL, DynamoDB, Redis
+
+## About
+- [Who We Are](https://xplatformsolutions.com/): Small senior engineering and consulting firm; cross-platform by default; production-grade from day one
+- [Contact](https://xplatformsolutions.com/): hello@xplatformsolutions.com — replies within one business day
+
+## Differentiators
+- Senior-only: every engineer is hands-on, no juniors
+- Cross-platform by default: iOS, Android, web, and backend as one product surface
+- Production-grade: observability, security, and CI/CD shipped on day one
+- Outcome-driven: success measured in shipped software and business results   

@@ -109,7 +109,7 @@ export function Header() {
       {/* Right: CTA */}
       <div className="header-right">
         <a className="button button-dark header-cta" href="/#contact">
-          Start a project <ArrowUpRight size={16} />
+          Let's talk <ArrowUpRight size={16} />
         </a>
       </div>
 

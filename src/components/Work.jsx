@@ -379,6 +379,7 @@ export function Work() {
                     src={project.screenshots[0]}
                     alt={`${project.title} project screenshot`}
                     loading="lazy"
+                    decoding="async"
                   />
 
                   <div className="portfolio-overlay">

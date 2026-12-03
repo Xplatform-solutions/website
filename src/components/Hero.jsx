@@ -118,10 +118,12 @@ export function Hero() {
       {/* Left floating card */}
       <div className="floating-card testimonial-left">
         <span className="quote-mark">“</span>
+        <h1>
         <p>
-          Thoughtful digital experiences that turn ambitious ideas into
+          Thoughtful digital experiencesThoughtful digital experiences that turn ambitious ideas into
           meaningful solutions.
         </p>
+        </h1>
         <strong>DESIGN WITH PURPOSE</strong>
       </div>
 

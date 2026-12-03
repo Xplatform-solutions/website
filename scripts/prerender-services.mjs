@@ -16,9 +16,16 @@ const organization = {
 };
 const assetFiles = await readdir(path.join(dist, "assets"));
 const stylesheet = assetFiles.find((file) => file.endsWith(".css"));
-const stylesheetTag = stylesheet ? `<link rel="stylesheet" href="/assets/${stylesheet}">` : "";
+const stylesheetTag = stylesheet
+  ? `<link rel="stylesheet" href="/assets/${stylesheet}">`
+  : "";
 
-const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+const esc = (value) =>
+  String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 
 for (const [slug, service] of Object.entries(servicePages)) {
   const url = `${siteUrl}/services/${slug}/`;
@@ -57,17 +64,41 @@ for (const [slug, service] of Object.entries(servicePages)) {
         "@type": "BreadcrumbList",
         "@id": `${url}#breadcrumb`,
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
-          { "@type": "ListItem", position: 2, name: "Services", item: `${siteUrl}/#services` },
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${siteUrl}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Services",
+            item: `${siteUrl}/#services`,
+          },
           { "@type": "ListItem", position: 3, name: service.name, item: url },
         ],
       },
     ],
   };
-  const related = service.related.map((relatedSlug) => `<a href="/services/${relatedSlug}/">${esc(servicePages[relatedSlug].name)}</a>`).join("\n");
-  const deliverables = service.deliverables.map((item) => `<li>${esc(item)}</li>`).join("\n");
-  const useCases = service.useCases.map((item) => `<article>${esc(item)}</article>`).join("\n");
-  const faqs = service.faqs.map(([question, answer]) => `<article><h3>${esc(question)}</h3><p>${esc(answer)}</p></article>`).join("\n");
+  const related = service.related
+    .map(
+      (relatedSlug) =>
+        `<a href="/services/${relatedSlug}/">${esc(servicePages[relatedSlug].name)}</a>`,
+    )
+    .join("\n");
+  const deliverables = service.deliverables
+    .map((item) => `<li>${esc(item)}</li>`)
+    .join("\n");
+  const useCases = service.useCases
+    .map((item) => `<article>${esc(item)}</article>`)
+    .join("\n");
+  const faqs = service.faqs
+    .map(
+      ([question, answer]) =>
+        `<article><h3>${esc(question)}</h3><p>${esc(answer)}</p></article>`,
+    )
+    .join("\n");
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -96,5 +127,11 @@ for (const [slug, service] of Object.entries(servicePages)) {
 }
 
 // Ensure the copied 404 document remains in the production root.
-try { await readFile(path.join(dist, "404.html")); } catch { /* Vite public assets should include it. */ }
-console.log(`Pre-rendered ${Object.keys(servicePages).length} SEO service pages.`);
+try {
+  await readFile(path.join(dist, "404.html"));
+} catch {
+  /* Vite public assets should include it. */
+}
+console.log(
+  `Pre-rendered ${Object.keys(servicePages).length} SEO service pages.`,
+);
