@@ -135,7 +135,7 @@ export const services = [
   {
     icon: Cloud,
     title: "Cloud & API Integration",
-    slug: "cloud-api-integration",
+    slug: "cloud-integrations",
     desc: "Connect systems and deploy reliable, scalable cloud infrastructure.",
     tags: ["AWS", "REST APIs", "DevOps"],
     details:

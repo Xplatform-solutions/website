@@ -112,28 +112,159 @@ const projects = [
     ],
 },
 
-  // {
-  //   id: 3,
-  //   title: "AI Knowledge Assistant",
-  //   category: "AI & Machine Learning",
-  //   tone: "green",
-  //   desc: "An intelligent knowledge assistant powered by retrieval-augmented generation.",
-  //   overview:
-  //     "An AI-powered application that allows users to interact with documents and retrieve relevant information.",
-  //   challenge:
-  //     "Finding specific information across large collections of documents.",
-  //   solution:
-  //     "A conversational AI assistant using document retrieval and language models.",
-  //   technologies: ["Python", "LangChain", "FAISS", "LLM"],
-  //   features: [
-  //     "Document processing",
-  //     "Semantic search",
-  //     "AI-powered answers",
-  //     "Knowledge retrieval",
-  //   ],
-  //   screenshots: [
-  //   ],
-  // },
+{
+  id: 3,
+  title: "Matrimonial App",
+  category: "Mobile Application",
+  tone: "rose",
+  desc: "A modern matrimonial mobile application that helps users discover compatible life partners, connect and build meaningful relationships.",
+  overview:
+    "A feature-rich matrimonial application designed to simplify the partner discovery journey. Users can create profiles, explore nearby partners, discover matches, chat with other members and manage their matrimonial preferences through an intuitive mobile experience.",
+  challenge:
+    "Finding compatible life partners, discovering genuine profiles and connecting with potential matches can be challenging. Traditional matchmaking approaches often lack convenience, accessibility and an engaging digital experience.",
+  solution:
+    "Developed a user-friendly matrimonial application with profile management, partner discovery, nearby search, match browsing and real-time communication features. The platform provides a centralized experience for discovering and connecting with potential life partners.",
+  technologies: [
+    "Flutter",
+    "Firebase",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "REST APIs",
+    "Push Notifications"
+  ],
+  features: [
+    "User registration and secure login",
+    "Google authentication and OTP login",
+    "Personal profile creation and management",
+    "Nearby partner discovery",
+    "Advanced partner search",
+    "Match discovery and browsing",
+    "Detailed partner profiles",
+    "Real-time chat and messaging",
+    "Push notifications",
+    "Saved profiles and favourites",
+    "Premium membership",
+    "Wallet and payment management",
+    "Profile sharing",
+    "Multi-language support",
+    "Account and privacy settings",
+    "Responsive mobile-first interface"
+  ],
+  screenshots: [
+    "/projects/project3/Cover.png",
+    "/projects/project3/1.png",
+  ],
+},
+
+
+{
+  id: 4,
+  title: "Exam Portal",
+  category: "Web Development",
+  tone: "blue",
+  desc: "A secure online examination platform for creating exams, managing candidates, conducting assessments and tracking results.",
+  overview:
+    "A comprehensive online examination platform designed to simplify digital assessments for organizations and educational institutions. It provides separate student and admin portals for exam management, question paper creation, candidate registration, online examinations, evaluation and result tracking.",
+  challenge:
+    "Managing examinations manually, creating multiple question paper sets, monitoring candidate activities and evaluating results can be time-consuming. Traditional examination systems also lack centralized management and effective online assessment capabilities.",
+  solution:
+    "Developed a centralized examination platform with dedicated admin and student portals. Administrators can create exams, manage question sets, import questions through Excel, monitor candidate submissions and evaluate results, while students can register and complete timed online examinations through a secure interface.",
+  technologies: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JavaScript",
+    "REST APIs",
+    "Docker",
+    "AWS EC2"
+  ],
+  features: [
+    "Separate Admin and Student Portals",
+    "Exam Creation and Management",
+    "Multiple Question Paper Sets",
+    "Excel-Based Question Import",
+    "MCQ and Descriptive Questions",
+    "Candidate Registration and Management",
+    "Timed Online Examinations",
+    "Automatic Answer Saving",
+    "Online Exam Monitoring",
+    "Browser Activity Monitoring",
+    "Face Detection and Proctoring",
+    "Warning-Based Exam Monitoring",
+    "Automatic Exam Submission",
+    "Manual and Automatic Evaluation",
+    "Results and Performance Dashboard",
+    "Email Notifications",
+    "Exam History and Submission Tracking",
+    "Responsive User Interface"
+  ],
+  screenshots: [
+    "/projects/project4/cover.png",
+    "/projects/project4/1.png",
+    "/projects/project4/2.png",
+    "/projects/project4/3.png",
+    "/projects/project4/4.png",
+    "/projects/project4/5.png",
+  ],
+},
+
+{
+  id: 5,
+  title: "Training Portal",
+  category: "Web Development",
+  tone: "blue",
+  desc: "A comprehensive employee training and development platform for managing people, training programs, assessments, interviews and organizational performance.",
+  overview:
+    "A centralized training management platform designed to streamline employee development and organizational operations. It provides dedicated management features for employee records, business units, training materials, technical domains, interviews, bench tracking, assessments and performance insights.",
+  challenge:
+    "Managing employee information, training activities, technical skill development, interview schedules and deployment status across different teams can become complex. Disconnected workflows make it difficult to track employee progress, coordinate training programs and maintain organizational visibility.",
+  solution:
+    "Developed a centralized Training Portal with an administrative dashboard that brings employee management, training operations, interview coordination and performance tracking into one platform. Administrators can manage engineers, organize training materials, monitor bench and deployment status, coordinate interviews and analyze organizational data through interactive dashboards.",
+  technologies: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JavaScript",
+    "REST APIs",
+    "Docker",
+    "AWS EC2"
+  ],
+  features: [
+    "Centralized Admin Dashboard",
+    "Employee and Engineer Management",
+    "Bulk Employee Upload",
+    "Business Unit Management",
+    "Business Unit Categories",
+    "Training Program Management",
+    "Training Materials and Resources",
+    "Technical Domain Management",
+    "Interview Scheduling and Management",
+    "Bench Tracking and Monitoring",
+    "Employee Deployment Tracking",
+    "Trainer Assignment",
+    "Client Interview Management",
+    "Mock Interview Tracking",
+    "Client Submission Management",
+    "Email Communication",
+    "Automated Email Workflows",
+    "Community and Knowledge Sharing",
+    "Organizational Analytics and Insights",
+    "Role-Based Admin Access",
+    "Mobile-Friendly Interface"
+  ],
+  screenshots: [
+    "/projects/project5/cover.png",
+    "/projects/project5/1.png",
+    "/projects/project5/2.png",
+    "/projects/project5/3.png",
+    "/projects/project5/4.png",
+    "/projects/project5/5.png",
+    "/projects/project5/6.png",
+  ],
+},
 ];
 
 export function Work() {
